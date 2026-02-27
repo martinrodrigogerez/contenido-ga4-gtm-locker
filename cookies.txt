@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+quotes.toscrape.com	TRUE	/	FALSE	1999999999	session	eyJjc3JmX3Rva2VuIjoibldLa1JVak1ib2dsWVZlSHNoUEpxbUxYR1FwaXJGYXR4RE5kRWZUeUJad0lBdUNjU3ZPeiJ9.aaHFrw.oXMJZauJQHX71rXS9qhoIFif38c
+
